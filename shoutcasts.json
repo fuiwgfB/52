@@ -16,10 +16,10 @@
     "metadata" : "true"
   },
   {
-    "identificator" : "rmi_euro",
-    "name" : "RMI Euro Disco",
-    "stream" : "https://ams-pioneer02.dedicateware.com:2655/stream",
-    "picture" : "https://fuiwgfb.github.io/52/italo_icon/RMI-Disco.png",
+    "identificator" : "paradise",
+    "name" : "The Disco Paradise - Italo Disco",
+    "stream" : "https://broadcast.miami/proxy/italodisco?mp=/stream",
+    "picture" : "https://fuiwgfb.github.io/52/italo_icon/paradise.png",
     "number" : "3",
     "metadata" : "true"
   },
