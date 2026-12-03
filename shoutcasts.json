@@ -8,10 +8,10 @@
     "metadata" : "true"
   },
   {
-    "identificator" : "mixperfect",
-    "name" : "MixPerfect Radio",
-    "stream" : "https://mixperfectradio.nl:9443/stream",
-    "picture" : "https://cdn-profiles.tunein.com/s352767/images/logod.png",
+    "identificator" : "fantasyitaloradio",
+    "name" : "Fantasy Italo Radio",
+    "stream" : "https://italo.live-streams.nl/fantasy",
+    "picture" : "https://www.italo.nu/icons/300x300.jpg",
     "number" : "2",
     "metadata" : "true"
   },
@@ -128,10 +128,10 @@
     "metadata" : "true"
   },
   {
-    "identificator" : "fantasyitaloradio",
-    "name" : "Fantasy Italo Radio",
-    "stream" : "https://italo.live-streams.nl/fantasy",
-    "picture" : "http://glavnoeradio.ru/uploads/logo/fantasy.webp",
+    "identificator" : "mixperfect",
+    "name" : "MixPerfect Radio",
+    "stream" : "https://mixperfectradio.nl:9443/stream",
+    "picture" : "https://cdn-profiles.tunein.com/s352767/images/logod.png",
     "number" : "18",
     "metadata" : "true"
   },
