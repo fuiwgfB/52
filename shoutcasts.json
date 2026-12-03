@@ -1,17 +1,17 @@
 [
   {
-    "identificator" : "rmi_ng",
-    "name" : "RMI New Generation",
-    "stream" : "https://ams-pioneer02.dedicateware.com:2545/stream",
-    "picture" : "https://fuiwgfb.github.io/52/italo_icon/RMI-New.png",
+    "identificator" : "italoradiofm",
+    "name" : "ItaloRadio.FM",
+    "stream" : "https://cc6.beheerstream.com/proxy/italoradiofm?mp=/stream",
+    "picture" : "https://italoradio.fm/wp-content/uploads/2018/02/FBHEADIMAGE-ITALORADIO.jpg",
     "number" : "1",
     "metadata" : "true"
   },
   {
-    "identificator" : "rmi_classic",
-    "name" : "RMI Disco Classic",
-    "stream" : "https://ams-pioneer02.dedicateware.com:2485/stream",
-    "picture" : "https://fuiwgfb.github.io/52/italo_icon/RMI-Classic.png",
+    "identificator" : "mixperfect",
+    "name" : "MixPerfect Radio",
+    "stream" : "https://mixperfectradio.nl:9443/stream",
+    "picture" : "https://cdn-profiles.tunein.com/s352767/images/logod.png",
     "number" : "2",
     "metadata" : "true"
   },
@@ -157,14 +157,6 @@
     "stream" : "http://synthizitalodisco.stream.laut.fm/synthizitalodisco",
     "picture" : "https://fuiwgfb.github.io/52/italo_icon/italodefault.jpg",
     "number" : "21",
-    "metadata" : "true"
-  },
-  {
-    "identificator" : "italo-disco",
-    "name" : "Italo-Disco",
-    "stream" : "https://italo-disco.stream.laut.fm/italo-disco",
-    "picture" : "https://fuiwgfb.github.io/52/italo_icon/italodefault.jpg",
-    "number" : "22",
     "metadata" : "true"
   }
 ]
